@@ -183,7 +183,7 @@ export default function Events() {
                       <div className="flex justify-between">
                         <span className="text-moonlight-400">Participants:</span>
                         <span className="text-lavender-300 font-semibold" data-testid={`text-event-participants-${event.id}`}>
-                          {event.currentParticipants}/{event.maxParticipants}
+                          {event.currentParticipants || 0}/{event.maxParticipants}
                         </span>
                       </div>
                     )}
@@ -204,12 +204,12 @@ export default function Events() {
                     <Button
                       onClick={() => joinEventMutation.mutate(event.id)}
                       disabled={joinEventMutation.isPending || 
-                        (event.maxParticipants && event.currentParticipants >= event.maxParticipants)}
+                        Boolean(event.maxParticipants && (event.currentParticipants || 0) >= event.maxParticipants)}
                       className="w-full bg-gradient-to-r from-lavender-600 to-lavender-800 hover:from-lavender-500 hover:to-lavender-700 text-moonlight-100 py-2 rounded-lg font-semibold transition-all duration-300"
                       data-testid={`button-join-event-${event.id}`}
                     >
                       {joinEventMutation.isPending ? "Joining..." : 
-                       (event.maxParticipants && event.currentParticipants >= event.maxParticipants) ? "Event Full" : "Join Tournament"}
+                       (event.maxParticipants && (event.currentParticipants || 0) >= event.maxParticipants) ? "Event Full" : "Join Tournament"}
                     </Button>
                   ) : event.status === "Upcoming" ? (
                     <Button

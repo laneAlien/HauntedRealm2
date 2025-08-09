@@ -69,8 +69,8 @@ export const LEADERBOARD_PERIODS = {
 
 // TON blockchain configuration (for future integration)
 export const TON_CONFIG = {
-  NETWORK: process.env.VITE_TON_NETWORK || "testnet",
-  MANIFEST_URL: process.env.VITE_TON_MANIFEST_URL || "",
+  NETWORK: import.meta.env.VITE_TON_NETWORK || "testnet",
+  MANIFEST_URL: import.meta.env.VITE_TON_MANIFEST_URL || "",
   // Add other TON-specific configuration as needed
 } as const;
 

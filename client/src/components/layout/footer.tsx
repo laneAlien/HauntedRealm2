@@ -41,31 +41,39 @@ export default function Footer() {
             <h4 className="font-cinzel font-semibold text-moonlight-100 mb-4">Game</h4>
             <ul className="space-y-2 text-moonlight-300">
               <li>
-                <Link href="/collection">
-                  <a className="hover:text-lavender-300 transition-colors" data-testid="link-footer-collection">
-                    Collection
-                  </a>
+                <Link 
+                  href="/collection"
+                  className="hover:text-lavender-300 transition-colors" 
+                  data-testid="link-footer-collection"
+                >
+                  Collection
                 </Link>
               </li>
               <li>
-                <Link href="/deck-builder">
-                  <a className="hover:text-lavender-300 transition-colors" data-testid="link-footer-deck-builder">
-                    Deck Builder
-                  </a>
+                <Link 
+                  href="/deck-builder"
+                  className="hover:text-lavender-300 transition-colors" 
+                  data-testid="link-footer-deck-builder"
+                >
+                  Deck Builder
                 </Link>
               </li>
               <li>
-                <Link href="/events">
-                  <a className="hover:text-lavender-300 transition-colors" data-testid="link-footer-tournaments">
-                    Tournaments
-                  </a>
+                <Link 
+                  href="/events"
+                  className="hover:text-lavender-300 transition-colors" 
+                  data-testid="link-footer-tournaments"
+                >
+                  Tournaments
                 </Link>
               </li>
               <li>
-                <Link href="/leaderboard">
-                  <a className="hover:text-lavender-300 transition-colors" data-testid="link-footer-leaderboard">
-                    Leaderboard
-                  </a>
+                <Link 
+                  href="/leaderboard"
+                  className="hover:text-lavender-300 transition-colors" 
+                  data-testid="link-footer-leaderboard"
+                >
+                  Leaderboard
                 </Link>
               </li>
             </ul>

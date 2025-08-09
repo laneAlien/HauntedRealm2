@@ -12,7 +12,14 @@ export default function Wallet() {
     enabled: !!user?.id,
   });
 
-  const { data: analytics, isLoading: analyticsLoading } = useQuery({
+  const { data: analytics, isLoading: analyticsLoading } = useQuery<{
+    totalValue?: string;
+    cardCount?: number;
+    powerScore?: number;
+    winRate?: string;
+    rarityIndex?: string;
+    synergyLevel?: string;
+  }>({
     queryKey: ["/api/analytics", user?.id],
     enabled: !!user?.id,
   });
